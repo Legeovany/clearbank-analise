@@ -1,0 +1,105 @@
+{
+  "gerado_em": "2026-08-24",
+  "total_transacoes_validas": 31,
+  "total_transacoes_invalidas": 9,
+  "total_duplicadas_removidas": 1,
+  "periodo": {
+    "data_mais_antiga": "2026-01-07",
+    "data_mais_recente": "2026-08-22",
+    "dias_analisados": 227
+  },
+  "resumo_mensal": {
+    "2026-01": {
+      "quantidade": 5,
+      "total_credito": 15307.1,
+      "total_debito": 1033.12,
+      "saldo": 14273.98,
+      "media": 3268.04,
+      "maior_valor": 7345.9,
+      "menor_valor": 137.82
+    },
+    "2026-02": {
+      "quantidade": 5,
+      "total_credito": 17525.2,
+      "total_debito": 1122.47,
+      "saldo": 16402.73,
+      "media": 3729.53,
+      "maior_valor": 12890.0,
+      "menor_valor": 68.25
+    },
+    "2026-03": {
+      "quantidade": 6,
+      "total_credito": 15086.05,
+      "total_debito": 424.19,
+      "saldo": 14661.86,
+      "media": 2585.04,
+      "maior_valor": 6850.7,
+      "menor_valor": 47.9
+    },
+    "2026-04": {
+      "quantidade": 4,
+      "total_credito": 8311.2,
+      "total_debito": 1062.9,
+      "saldo": 7248.3,
+      "media": 2343.53,
+      "maior_valor": 5420.8,
+      "menor_valor": 128.65
+    },
+    "2026-05": {
+      "quantidade": 4,
+      "total_credito": 17406.05,
+      "total_debito": 449.19,
+      "saldo": 16956.86,
+      "media": 4463.81,
+      "maior_valor": 11250.9,
+      "menor_valor": 63.75
+    },
+    "2026-06": {
+      "quantidade": 2,
+      "total_credito": 7900.0,
+      "total_debito": 521.33,
+      "saldo": 7378.67,
+      "media": 4210.66,
+      "maior_valor": 7900.0,
+      "menor_valor": 521.33
+    },
+    "2026-07": {
+      "quantidade": 1,
+      "total_credito": 0.0,
+      "total_debito": 1540.75,
+      "saldo": -1540.75,
+      "media": 1540.75,
+      "maior_valor": 1540.75,
+      "menor_valor": 1540.75
+    },
+    "2026-08": {
+      "quantidade": 4,
+      "total_credito": 40186.1,
+      "total_debito": 167.35,
+      "saldo": 40018.75,
+      "media": 10088.36,
+      "maior_valor": 25000.0,
+      "menor_valor": 167.35
+    }
+  },
+  "transacoes_suspeitas": [
+    {
+      "id": 209,
+      "cliente_id": "CLI202",
+      "data": "2026-02-20",
+      "valor": 12890.0
+    },
+    {
+      "id": 225,
+      "cliente_id": "CLI201",
+      "data": "2026-05-20",
+      "valor": 11250.9
+    },
+    {
+      "id": 238,
+      "cliente_id": "CLI204",
+      "data": "2026-08-14",
+      "valor": 25000.0
+    }
+  ]
+}

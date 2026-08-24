@@ -1,0 +1,42 @@
+id,data,cliente_id,tipo,valor,descricao,categoria
+201,2026-01-07,CLI201,credito,5820.45,Pagamento contrato,salario
+202,2026-01-11,CLI204,debito,137.82,Cafeteria,alimentacao
+203,2026-01-16,CLI202,credito,7345.90,Transferência familiar,transferencia
+203,2026-01-16,CLI202,credito,7345.90,Transferência familiar,transferencia
+204,2026-01-21,CLI205,debito,895.30,Seguro residencial,moradia
+205,2026-01-29,CLI203,credito,2140.75,Serviço de consultoria,salario
+206,2026-02-04,CLI201,debito,68.25,Internet residencial,conta
+207,2026-02-09,CLI206,credito,4635.20,Pagamento projeto,transferencia
+208,2026-02-15,CLI204,debito,312.67,Restaurante,alimentacao
+209,2026-02-20,CLI202,credito,12890.00,Bônus anual,salario
+210,2026-02-27,CLI205,debito,741.55,Manutenção apartamento,moradia
+211,2026-03-04,CLI203,debito,219.40,Combustível,transporte
+212,2026-03-08,CLI201,credito,4975.35,Salário março,salario
+213,2026-03-13,CLI206,debito,156.89,Medicamentos,saude
+214,2026-03-19,CLI204,credito,3260.00,Reembolso viagem,transferencia
+215,2026-03-25,CLI202,debito,47.90,Aplicativo de música,assinatura
+216,2026-03-30,CLI205,credito,6850.70,Pagamento fornecedor,transferencia
+217,2026-04-03,CLI203,debito,128.65,Transporte público,transporte
+218,2026-04-07,CLI206,credito,5420.80,Pagamento freelance,salario
+219,2026-04-12,CLI201,debito,934.25,Compras domésticas,compra
+220,2026-04-18,CLI204,credito,2890.40,Comissão de vendas,salario
+221,2026-04-24,CLI205,debito,-275.60,Estorno incorreto,compra
+222,2026-05-02,CLI202,credito,6155.15,Salário maio,salario
+223,2026-05-06,CLI203,debito,385.44,Conta de gás,conta
+224,2026-05-14,CLI206,pix,725.00,Transferência instantânea,transferencia
+225,2026-05-20,CLI201,credito,11250.90,Venda de equipamento,transferencia
+226,2026-05-28,CLI204,debito,63.75,Plano de streaming,assinatura
+227,2026-06-03,,credito,4380.25,Pagamento sem cliente,salario
+228,2026-06-09,CLI205,debito,521.33,Compra supermercado,compra
+229,2026-06-17,CLI203,credito,7900.00,Projeto concluído,transferencia
+230,2026-06-23,CLI206,debito,invalid_value,Compra com erro,compra
+231,2026-07-01,CLI202,credito,wrong_value,Receita inválida,salario
+232,2026-07-08,CLI201,debito,1540.75,Aluguel julho,moradia
+233,01-15-2026,CLI204,credito,3645.80,Pagamento data inválida,salario
+234,2026-07-19,CLI205,debito,0.00,Transação sem valor,compra
+235,,CLI206,debito,284.60,Data ausente,conta
+236,2026-08-02,CLI203,credito,9450.65,Receita extraordinária,transferencia
+237,2026-08-09,CLI201,debito,167.35,Farmácia agosto,saude
+238,2026-08-14,CLI204,credito,25000.00,Transferência de alto valor,transferencia
+239,2026-08-18,CLI202,debito,wrong_value,Pagamento inválido,conta
+240,2026-08-22,CLI205,credito,5735.45,Pagamento final contrato,salario
